@@ -1,1 +1,17 @@
-Meeting-20150416
+* First milestone
+  * issue?
+* Business model
+  * Product
+    * BH HAT for RPI2
+    * Standalone full functional board
+    * Ground station (PC/Mobile)
+    * APM firmware
+    * Parts
+  * Target consumer
+    * Early. RC amateur
+    * Major. Photographer, Toy manufacturer
+    * Post. Professional markets
+  * Sales model
+    * Sell
+    * Lease
+    * 4S service
