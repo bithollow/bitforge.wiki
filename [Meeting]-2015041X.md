@@ -7,6 +7,8 @@
     * Ground station (PC/Mobile)
     * APM firmware
     * Parts
+    * SDK
+    * Service
   * Target consumer
     * Early. RC amateur
     * Major. Photographer, Toy manufacturer
