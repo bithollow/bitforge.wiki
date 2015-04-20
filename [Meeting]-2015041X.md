@@ -15,3 +15,7 @@
     * Sell
     * Lease
     * 4S service
+* Our Mission, Vision, Core Values <= For long-term growth, we need this.
+    * Mission
+    * Vision
+    * Core Values
