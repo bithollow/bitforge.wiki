@@ -11,7 +11,7 @@
     * Service
   * Target consumer
     * Early. RC amateur
-    * Major. Photographer, Toy manufacturer
+    * Major. Photographer, University Student, Toy manufacturer
     * Post. Professional markets
   * Sales model
     * Sell
