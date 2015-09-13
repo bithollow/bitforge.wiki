@@ -30,7 +30,7 @@
   - output: preempt-rt patched Linux 4.1.6 for RPI armv7a-hf
 - issue: Linux wifi driver
   - output: support usb wifi we have
-- issue: integrate wifi daemon to rootfs
+- issue: integrate wifi + avahi daemon to rootfs
   - output: rpi.img.bz2 with all updated software
 - software feature check list:
   - APM Copter 3.3
