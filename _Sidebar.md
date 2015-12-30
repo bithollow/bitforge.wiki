@@ -7,6 +7,7 @@
 ###[-20150929](https://github.com/bithollow/manifests/wiki/%5BMeeting%5D-20150929)
 ###[-20151106](https://github.com/bithollow/manifests/wiki/%5BMeeting%5D-20151106)
 ###[-20151221](https://github.com/bithollow/manifests/wiki/%5BMeeting%5D-20151221)
+###[-20151231](https://github.com/bithollow/manifests/wiki/%5BMeeting%5D-20151231)
 
 # Minestone
 
