@@ -12,9 +12,11 @@
 ###[-20160311](https://github.com/bithollow/bitforge/wiki/%5BMeeting%5D-20160311)
 ###[-20160818](https://github.com/bithollow/bitforge/wiki/%5BMeeting%5D-20160818)
 ###[-20161110](https://github.com/bithollow/bitforge/wiki/%5BMeeting%5D-20161110)
+###[-20161117](https://github.com/bithollow/bitforge/wiki/%5BMeeting%5D-20161117)
 
 # Minestone
 
 ###[-M1](https://github.com/bithollow/bitforge/milestones/%5BM1%5D%20Basic%20hardware%20and%20software)
 ###[-M2](https://github.com/bithollow/bitforge/milestones/%5BM2%5D%20Full-brown%20BH%20board%20and%20introduction%20site)
+
 # Roadmap
