@@ -14,7 +14,7 @@
 ###[-20161110](https://github.com/bithollow/bitforge/wiki/%5BMeeting%5D-20161110)
 ###[-20161117](https://github.com/bithollow/bitforge/wiki/%5BMeeting%5D-20161117)
 
-# Minestone
+# Milestones
 
 ###[-M1](https://github.com/bithollow/bitforge/milestone/1)
 ###[-M2](https://github.com/bithollow/bitforge/milestone/2)
