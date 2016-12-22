@@ -17,7 +17,7 @@
 ###[-20161201](https://github.com/bithollow/bitforge/wiki/%5BMeeting%5D-20161201)
 ###[-20161208](https://github.com/bithollow/bitforge/wiki/%5BMeeting%5D-20161208)
 ###[-20161215](https://github.com/bithollow/bitforge/wiki/%5BMeeting%5D-20161215)
-###[-20161222](https://github.com/bithollow/bitforge/wiki/%5BMeeting%5D-20161223)
+###[-20161223](https://github.com/bithollow/bitforge/wiki/%5BMeeting%5D-20161223)
 
 # Milestones
 
